@@ -82,3 +82,4 @@ coverage.xml
 *.key
 secrets/
 credentials/.env
+.env
